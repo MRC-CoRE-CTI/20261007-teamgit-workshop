@@ -1,0 +1,18 @@
+---
+title: "Rrrresearchers"
+---
+
+Info for R researchers.
+
+## Can include code chunks
+
+### In R
+
+```{r}
+random_hyper_params = round(10*runif(2))
+
+curve(dbeta(x, shape1 = random_hyper_params[1], shape2=random_hyper_params[2]))
+```
+
+### and can include graphs
+
